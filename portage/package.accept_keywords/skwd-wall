@@ -1,0 +1,4 @@
+gui-apps/quickshell ~amd64
+x11-misc/matugen ~amd64
+dev-cpp/cpptrace ~amd64
+dev-libs/libdwarf ~amd64

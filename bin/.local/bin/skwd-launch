@@ -1,0 +1,4 @@
+#!/bin/sh
+pgrep -x skwd-walld >/dev/null || "$HOME/.local/bin/skwd-walld" --wait-for-session >/dev/null 2>&1 &
+sleep 1
+exec "$HOME/.local/bin/skwd-wall-v2"
